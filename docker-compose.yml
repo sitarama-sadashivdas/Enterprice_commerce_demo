@@ -1,0 +1,9 @@
+
+version: "3.9"
+services:
+  mongodb:
+    image: mongo:8
+  redis:
+    image: redis:8
+  rabbitmq:
+    image: rabbitmq:management

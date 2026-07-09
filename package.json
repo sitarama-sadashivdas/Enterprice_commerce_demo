@@ -1,0 +1,9 @@
+
+{
+  "name":"enterprise-commerce-demo",
+  "private":true,
+  "packageManager":"pnpm@10",
+  "scripts":{
+    "dev":"echo Demo scaffold"
+  }
+}
